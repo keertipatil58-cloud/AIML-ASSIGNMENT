@@ -1,0 +1,38 @@
+Text Challenges (Messy Sentences & Preprocessing)
+
+🔹 20 Messy Sentences
+Heyyyy!!! how r u?? 😂
+Win $$$ now!!! click here!!!
+Gud mrng bro 😊
+I luv this movie soooo much!!!
+OMG!!! this is amaaazing 😍
+Plz send d file asap
+LOL 😂 that was funny
+Freeeeee offer just for u!!!
+Where r u???
+Thnx a lot!!!
+This is gr8 👍
+U won prize click link now!!!
+I am sooo tireddd
+Hiiiiiiiiiiii
+Whattttt is this??
+Meet me @ 5pm
+Ur order is ready!!!
+This product iz bad
+Cant waiiit 😁
+Okiee 👍
+
+🔹 Problems Identified
+Slang: u, ur, gr8, plz
+Emojis: 😂 😍 👍
+Typos: gud, amaaazing
+Repeated letters: heyyyy, soooo
+Special symbols: $$$ !!!
+
+🔹 Preprocessing Needed
+Convert to lowercase
+Remove punctuation
+Remove emojis
+Correct spelling
+Remove stopwords (is, the, a)
+Normalize words (soooo → so)

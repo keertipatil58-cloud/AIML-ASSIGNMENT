@@ -1,0 +1,26 @@
+👉 Predict: Should I Play Outside?
+
+🔹 Features (Conditions Used)
+Weather (Sunny / Rainy / Cloudy)
+Temperature (Hot / Mild / Cool)
+Wind (Strong / Weak)
+
+🌳 Decision Tree (Draw This in Exam)
+                 Weather
+               /    |     \
+           Sunny  Rainy  Cloudy
+            /        |        \
+      Humidity     Wind       YES
+       /   \       /   \
+    High  Normal Strong Weak
+     |       |      |      |
+    NO      YES     NO    YES
+
+🔹 Explanation
+If Weather = Cloudy → ✅ Play
+If Weather = Sunny:
+High Humidity → ❌ Don’t play
+Normal Humidity → ✅ Play
+If Weather = Rainy:
+Strong Wind → ❌ Don’t play
+Weak Wind → ✅ Play

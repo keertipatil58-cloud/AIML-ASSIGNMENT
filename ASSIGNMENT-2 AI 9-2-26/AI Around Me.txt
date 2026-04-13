@@ -1,0 +1,41 @@
+List 10 real-life AI applications you use daily and explain how ML might work behind each in 1–2 lines.
+
+1. Google Search
+
+ML ranks pages based on relevance using past user clicks, keywords, and behavior patterns.
+
+2. YouTube Recommendations
+
+ML analyzes your watch history, likes, and watch time to suggest similar videos.
+
+3. Instagram / Facebook Feed
+
+AI predicts which posts you’ll engage with by learning from your likes, comments, and scrolling time.
+
+4. Google Maps Navigation
+
+ML predicts traffic using real-time location data from users and past traffic patterns.
+
+5. Voice Assistants (Siri / Google Assistant / Alexa)
+
+Speech recognition models convert voice to text, and NLP models understand the meaning of your request.
+
+6. Amazon / Flipkart Recommendations
+
+ML suggests products based on your search history, purchases, and similar users’ behavior.
+
+7. Gmail Spam Filter
+
+ML models classify emails as spam or not by learning from millions of labeled examples.
+
+8. Face Unlock in Smartphones
+
+Computer vision models detect facial features and match them with stored face data.
+
+9. Netflix Recommendations
+
+ML predicts what you might like by comparing your watch history with other users.
+
+10. Online Ads (Google / Instagram Ads)
+
+AI shows targeted ads based on your browsing history, interests, and demographics.

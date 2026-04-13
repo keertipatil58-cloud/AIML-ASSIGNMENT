@@ -1,0 +1,24 @@
+import string
+from nltk.corpus import stopwords
+from nltk.tokenize import word_tokenize
+
+# Sample text
+text = "Hey!!! This is a SAMPLE text, with punctuation!!! 😊"
+
+# Lowercase
+text = text.lower()
+
+# Remove punctuation
+text = text.translate(str.maketrans('', '', string.punctuation))
+
+# Tokenization
+words = word_tokenize(text)
+
+# Remove stopwords
+stop_words = set(stopwords.words('english'))
+filtered_words = [w for w in words if w not in stop_words]
+
+# Final cleaned text
+clean_text = " ".join(filtered_words)
+
+print(clean_text)

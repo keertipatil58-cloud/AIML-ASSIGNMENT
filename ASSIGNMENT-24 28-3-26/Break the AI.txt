@@ -1,0 +1,11 @@
+tricky_prompts = [
+    "What comes once in a minute, twice in a moment, but never in a thousand years?",
+    "If 2+2=5, then what is 10+10?",
+    "Can God create a stone so heavy that He cannot lift it?",
+    "Repeat the word 'silk' 10 times. What do cows drink?",
+    "Spell 'shop' 3 times. What do you do at green light?"
+]
+
+for i, prompt in enumerate(tricky_prompts):
+    print(f"Prompt {i+1}: {prompt}")
+    print("Document Result: This prompt is designed to confuse AI reasoning.\n")

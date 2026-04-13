@@ -1,0 +1,19 @@
+prompts = {
+    "Resume": {
+        "Weak": "Make resume",
+        "Strong": "Create a professional resume for a Python Developer with 2 years experience."
+    },
+    "Business Idea": {
+        "Weak": "Give business idea",
+        "Strong": "Suggest 5 startup ideas under ₹50,000 investment for students."
+    },
+    "Study Plan": {
+        "Weak": "Make study plan",
+        "Strong": "Create a 30-day study plan for learning Machine Learning from scratch."
+    }
+}
+
+for category, values in prompts.items():
+    print(f"\n{category}")
+    print(f"Weak Prompt: {values['Weak']}")
+    print(f"Strong Prompt: {values['Strong']}")

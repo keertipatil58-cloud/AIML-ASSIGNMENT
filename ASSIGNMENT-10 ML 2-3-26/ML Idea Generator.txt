@@ -1,0 +1,65 @@
+Suggest ML problems in college, healthcare, shopping and describe input → output.
+
+Problem: Student Performance Prediction
+
+Input → Output
+
+Input:
+- Attendance percentage
+- Previous semester marks
+- Assignment scores
+- Study hours per week
+
+Output:
+- Predicted final grade (A/B/C/D)
+OR
+- Pass / Fail prediction
+
+Problem: Smart Attendance System
+Input:
+- Face image from camera
+
+Output:
+- Student name
+- Attendance marked (Present/Absent)
+
+Problem: Disease Prediction System
+Input:
+- Age
+- Symptoms
+- Blood pressure
+- Sugar level
+- Medical history
+
+Output:
+- Disease risk level (Low/Medium/High)
+
+Problem: Hospital Readmission Prediction
+Input:
+- Previous diagnosis
+- Treatment history
+- Medication details
+- Age
+
+Output:
+- Probability of readmission (0–100%)
+
+Problem: Product Recommendation System
+Input:
+- User purchase history
+- Search history
+- Ratings
+- Cart items
+
+Output:
+- Recommended products list
+
+Problem: Sales Forecasting
+Input:
+- Past sales data
+- Season
+- Discounts
+- Festival periods
+
+Output:
+- Predicted future sales

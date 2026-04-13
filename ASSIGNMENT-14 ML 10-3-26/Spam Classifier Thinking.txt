@@ -1,0 +1,46 @@
+Spam Classifier Thinking
+7
+🔹 Goal
+
+Design a system to classify messages as:
+
+Spam ❌
+Not Spam (Ham) ✅
+🔹 1. Features (What to Check)
+
+The model looks at:
+
+📌 Keywords: “Free”, “Win”, “Offer”, “Click now”
+📌 Number of links
+📌 Sender email (unknown/suspicious)
+📌 Message length
+📌 Special characters (!!! $$$)
+📌 Frequency of capital letters
+🔹 2. Data Needed
+
+To train the model:
+
+Large dataset of emails/messages
+Each labeled as:
+Spam
+Not Spam
+
+👉 Example:
+
+“Win ₹10000 now!!!” → Spam
+“Meeting at 5 PM” → Not Spam
+🔹 3. Algorithms Used
+Naive Bayes (most common)
+Logistic Regression
+KNN
+Decision Trees
+🔹 4. Possible Mistakes
+❌ False Positive
+
+Normal message marked as spam
+👉 Example: Important email goes to spam
+
+❌ False Negative
+
+Spam message marked as normal
+👉 Example: Scam message enters inbox

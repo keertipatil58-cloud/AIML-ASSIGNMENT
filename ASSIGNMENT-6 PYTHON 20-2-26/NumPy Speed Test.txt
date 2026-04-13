@@ -1,0 +1,25 @@
+Compare Python lists vs NumPy arrays with 1M numbers, measure execution time, write 3 observations.
+
+import time
+import numpy as np
+
+# Creating 1 Million numbers
+size = 1000000
+
+# Python List Test
+start_time = time.time()
+py_list = list(range(size))
+py_result = [x * 2 for x in py_list]
+end_time = time.time()
+python_time = end_time - start_time
+
+print("Python List Time:", python_time)
+
+# NumPy Array Test
+start_time = time.time()
+np_array = np.arange(size)
+np_result = np_array * 2
+end_time = time.time()
+numpy_time = end_time - start_time
+
+print("NumPy Array Time:", numpy_time)

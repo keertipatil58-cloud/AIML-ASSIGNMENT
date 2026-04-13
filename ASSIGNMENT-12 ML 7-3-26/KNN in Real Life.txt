@@ -1,0 +1,69 @@
+🎬 KNN in Real Life: Netflix-like Recommendations
+6
+🔹 What is KNN?
+
+K-Nearest Neighbors (KNN) is a simple algorithm that finds the most similar items or users based on data.
+
+“K” = number of nearest neighbors
+“Nearest” = most similar (based on distance or similarity score)
+🍿 How Netflix Uses KNN (Simplified)
+
+Imagine how Netflix recommends movies:
+
+Collect data
+What movies you watched
+Your ratings (likes/dislikes)
+Find similar users
+Compare your taste with others
+Identify users who like similar movies
+Pick K nearest users
+Example: K = 3 → pick top 3 similar users
+Recommend movies
+Suggest movies liked by those users that you haven’t watched
+
+👉 This is called Collaborative Filtering using KNN
+
+📊 Small Similarity Example
+
+Let’s take a simple dataset:
+
+User	Avengers	Titanic	Inception
+A	5	3	4
+B	4	2	5
+C	1	5	2
+You	5	?	4
+🔹 Step 1: Find similarity
+
+We compare You with others (using simple difference or Euclidean distance):
+
+Similarity with A → very close (same taste)
+Similarity with B → also close
+Similarity with C → very different
+
+👉 So nearest neighbors = A and B (K=2)
+
+🔹 Step 2: Predict missing rating
+
+Look at how A and B rated Titanic:
+
+A → 3
+B → 2
+
+👉 Average = (3 + 2) / 2 = 2.5
+
+✅ Final Recommendation
+
+Since predicted rating is low (2.5) →
+👉 System may NOT recommend Titanic
+
+Instead, it suggests movies liked by A & B that you haven’t seen.
+
+🧠 Key Idea (Simple Words)
+Find people like you
+See what they like
+Recommend those items
+🔥 Real-Life Applications
+🎬 Movie recommendations (Netflix)
+🛒 Product suggestions (Amazon)
+🎵 Music recommendations (Spotify)
+👥 Friend suggestions (social media)

@@ -1,0 +1,28 @@
+from nltk.corpus import wordnet
+
+word_pairs = [
+    ("car", "automobile"),
+    ("dog", "cat"),
+    ("book", "pen"),
+    ("happy", "joyful"),
+    ("computer", "laptop")
+]
+
+for w1, w2 in word_pairs:
+    syn1 = wordnet.synsets(w1)
+    syn2 = wordnet.synsets(w2)
+
+    if syn1 and syn2:
+        similarity = syn1[0].wup_similarity(syn2[0])
+        print(f"Similarity between {w1} and {w2}: {similarity}")
+
+
+Install
+
+pip install nltk
+
+
+Download Dataset
+
+import nltk
+nltk.download('wordnet')

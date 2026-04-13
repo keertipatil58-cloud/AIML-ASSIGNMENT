@@ -1,0 +1,29 @@
+Clean a dataset by handling missing values, removing duplicates, standardizing text, and explain why cleaning matters.
+
+import pandas as pd
+
+# Sample dataset
+data = {
+    "Name": ["Aman", "Riya", "aman", "Kiran", None],
+    "Marks": [85, None, 85, 78, 90],
+    "City": ["Bangalore", "Mumbai", "bangalore", "Delhi", "Delhi"]
+}
+
+df = pd.DataFrame(data)
+
+print("Original Dataset:")
+print(df)
+
+# 1️⃣ Handle Missing Values
+df["Marks"].fillna(df["Marks"].mean(), inplace=True)
+df["Name"].fillna("Unknown", inplace=True)
+
+# 2️⃣ Remove Duplicates
+df.drop_duplicates(inplace=True)
+
+# 3️⃣ Standardize Text (Lowercase)
+df["Name"] = df["Name"].str.lower()
+df["City"] = df["City"].str.lower()
+
+print("\nCleaned Dataset:")
+print(df)
